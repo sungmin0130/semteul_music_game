@@ -1,0 +1,430 @@
+[
+    {
+        "time": 5.29,
+        "lane": "LEFT"
+    },
+    {
+        "time": 5.76,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 6.22,
+        "lane": "UP"
+    },
+    {
+        "time": 7.17,
+        "lane": "LEFT"
+    },
+    {
+        "time": 7.64,
+        "lane": "LEFT"
+    },
+    {
+        "time": 8.1,
+        "lane": "DOWN"
+    },
+    {
+        "time": 8.61,
+        "lane": "LEFT"
+    },
+    {
+        "time": 9.15,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 10.1,
+        "lane": "LEFT"
+    },
+    {
+        "time": 11.52,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 11.98,
+        "lane": "LEFT"
+    },
+    {
+        "time": 12.42,
+        "lane": "UP"
+    },
+    {
+        "time": 12.91,
+        "lane": "UP"
+    },
+    {
+        "time": 13.84,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 16.65,
+        "lane": "UP"
+    },
+    {
+        "time": 18.04,
+        "lane": "DOWN"
+    },
+    {
+        "time": 18.53,
+        "lane": "LEFT"
+    },
+    {
+        "time": 18.99,
+        "lane": "UP"
+    },
+    {
+        "time": 19.46,
+        "lane": "UP"
+    },
+    {
+        "time": 19.92,
+        "lane": "DOWN"
+    },
+    {
+        "time": 20.39,
+        "lane": "LEFT"
+    },
+    {
+        "time": 20.87,
+        "lane": "DOWN"
+    },
+    {
+        "time": 21.34,
+        "lane": "LEFT"
+    },
+    {
+        "time": 21.8,
+        "lane": "LEFT"
+    },
+    {
+        "time": 22.27,
+        "lane": "DOWN"
+    },
+    {
+        "time": 22.73,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 23.17,
+        "lane": "DOWN"
+    },
+    {
+        "time": 24.17,
+        "lane": "LEFT"
+    },
+    {
+        "time": 24.61,
+        "lane": "UP"
+    },
+    {
+        "time": 26.49,
+        "lane": "LEFT"
+    },
+    {
+        "time": 26.96,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 27.91,
+        "lane": "LEFT"
+    },
+    {
+        "time": 28.37,
+        "lane": "UP"
+    },
+    {
+        "time": 28.84,
+        "lane": "DOWN"
+    },
+    {
+        "time": 29.3,
+        "lane": "UP"
+    },
+    {
+        "time": 29.77,
+        "lane": "UP"
+    },
+    {
+        "time": 30.23,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 30.7,
+        "lane": "DOWN"
+    },
+    {
+        "time": 31.18,
+        "lane": "DOWN"
+    },
+    {
+        "time": 32.58,
+        "lane": "LEFT"
+    },
+    {
+        "time": 33.04,
+        "lane": "DOWN"
+    },
+    {
+        "time": 33.51,
+        "lane": "DOWN"
+    },
+    {
+        "time": 34.46,
+        "lane": "DOWN"
+    },
+    {
+        "time": 35.39,
+        "lane": "DOWN"
+    },
+    {
+        "time": 35.85,
+        "lane": "LEFT"
+    },
+    {
+        "time": 36.34,
+        "lane": "DOWN"
+    },
+    {
+        "time": 36.8,
+        "lane": "DOWN"
+    },
+    {
+        "time": 37.73,
+        "lane": "UP"
+    },
+    {
+        "time": 38.66,
+        "lane": "LEFT"
+    },
+    {
+        "time": 39.89,
+        "lane": "DOWN"
+    },
+    {
+        "time": 40.33,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 40.8,
+        "lane": "DOWN"
+    },
+    {
+        "time": 41.73,
+        "lane": "DOWN"
+    },
+    {
+        "time": 42.19,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 43.14,
+        "lane": "UP"
+    },
+    {
+        "time": 43.61,
+        "lane": "UP"
+    },
+    {
+        "time": 44.07,
+        "lane": "LEFT"
+    },
+    {
+        "time": 44.54,
+        "lane": "LEFT"
+    },
+    {
+        "time": 45.0,
+        "lane": "DOWN"
+    },
+    {
+        "time": 45.49,
+        "lane": "DOWN"
+    },
+    {
+        "time": 45.95,
+        "lane": "UP"
+    },
+    {
+        "time": 46.42,
+        "lane": "DOWN"
+    },
+    {
+        "time": 46.88,
+        "lane": "DOWN"
+    },
+    {
+        "time": 47.37,
+        "lane": "UP"
+    },
+    {
+        "time": 47.83,
+        "lane": "LEFT"
+    },
+    {
+        "time": 48.76,
+        "lane": "LEFT"
+    },
+    {
+        "time": 49.23,
+        "lane": "LEFT"
+    },
+    {
+        "time": 50.16,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 50.64,
+        "lane": "DOWN"
+    },
+    {
+        "time": 51.57,
+        "lane": "LEFT"
+    },
+    {
+        "time": 52.04,
+        "lane": "LEFT"
+    },
+    {
+        "time": 52.5,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 52.96,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 53.45,
+        "lane": "LEFT"
+    },
+    {
+        "time": 54.38,
+        "lane": "LEFT"
+    },
+    {
+        "time": 54.85,
+        "lane": "DOWN"
+    },
+    {
+        "time": 55.33,
+        "lane": "UP"
+    },
+    {
+        "time": 55.8,
+        "lane": "DOWN"
+    },
+    {
+        "time": 56.26,
+        "lane": "UP"
+    },
+    {
+        "time": 56.73,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 57.68,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 58.14,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 59.07,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 60.02,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 60.49,
+        "lane": "DOWN"
+    },
+    {
+        "time": 61.42,
+        "lane": "LEFT"
+    },
+    {
+        "time": 61.88,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 63.3,
+        "lane": "LEFT"
+    },
+    {
+        "time": 64.69,
+        "lane": "LEFT"
+    },
+    {
+        "time": 65.18,
+        "lane": "UP"
+    },
+    {
+        "time": 65.64,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 66.11,
+        "lane": "DOWN"
+    },
+    {
+        "time": 67.04,
+        "lane": "DOWN"
+    },
+    {
+        "time": 67.5,
+        "lane": "DOWN"
+    },
+    {
+        "time": 67.96,
+        "lane": "DOWN"
+    },
+    {
+        "time": 69.85,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 70.31,
+        "lane": "DOWN"
+    },
+    {
+        "time": 70.8,
+        "lane": "UP"
+    },
+    {
+        "time": 71.26,
+        "lane": "DOWN"
+    },
+    {
+        "time": 71.73,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 72.19,
+        "lane": "LEFT"
+    },
+    {
+        "time": 72.66,
+        "lane": "DOWN"
+    },
+    {
+        "time": 73.61,
+        "lane": "DOWN"
+    },
+    {
+        "time": 74.54,
+        "lane": "UP"
+    },
+    {
+        "time": 75.0,
+        "lane": "DOWN"
+    },
+    {
+        "time": 75.46,
+        "lane": "RIGHT"
+    },
+    {
+        "time": 76.42,
+        "lane": "UP"
+    }
+]

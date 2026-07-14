@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>셈틀 AI 리듬게임</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+    <div id="loginUI" class="overlay" style="display: none;">
+        <h2>셈틀 AI 리듬게임</h2>
+        <input type="text" id="studentIdInput" placeholder="학번 (예: 2200)">
+        <input type="text" id="nameInput" placeholder="이름 (예: 홍길동)">
+        <button id="startBtn">시작하기</button>
+    </div>
+
+    <div id="selectUI" class="overlay" style="display: none;">
+        <h2>노래 선택</h2>
+        <div id="songList" style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="display: flex; gap: 10px;">
+                <button class="song-btn" data-song="song1" style="flex: 1;">RED RED - CORTIS(코르티스)</button>
+                <button class="rank-btn" data-song="song1"
+                    style="background-color: gold; color: black; font-weight: bold; padding: 0 15px; border-radius: 5px; cursor: pointer;">👑</button>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="song-btn" data-song="song2" style="flex: 1;">LOVE ATTACK - RESCENE(리센느)</button>
+                <button class="rank-btn" data-song="song2"
+                    style="background-color: gold; color: black; font-weight: bold; padding: 0 15px; border-radius: 5px; cursor: pointer;">👑</button>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="song-btn" data-song="song3" style="flex: 1;">It`s me - 아이릿(ILLIT)</button>
+                <button class="rank-btn" data-song="song3"
+                    style="background-color: gold; color: black; font-weight: bold; padding: 0 15px; border-radius: 5px; cursor: pointer;">👑</button>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="song-btn" data-song="song4" style="flex: 1;">LEMONEADE - aespa</button>
+                <button class="rank-btn" data-song="song4"
+                    style="background-color: gold; color: black; font-weight: bold; padding: 0 15px; border-radius: 5px; cursor: pointer;">👑</button>
+            </div>
+            <div style="display: flex; gap: 10px;">
+                <button class="song-btn" data-song="song5" style="flex: 1;">Lemon Tang - Hearts2Hearts (하츠투하츠)</button>
+                <button class="rank-btn" data-song="song5"
+                    style="background-color: gold; color: black; font-weight: bold; padding: 0 15px; border-radius: 5px; cursor: pointer;">👑</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="leaderboardUI" class="overlay" style="display: none; z-index: 20;">
+        <h2 id="lbTitle" style="color: gold;">🏆 TOP 5 랭킹</h2>
+        <div id="lbList"
+            style="text-align: left; margin: 20px 0; min-height: 150px; font-size: 18px; line-height: 1.8;">
+        </div>
+        <button id="lbCloseBtn" class="song-btn">닫기</button>
+    </div>
+
+    <div id="pauseUI" class="overlay" style="display: none; z-index: 10;">
+        <h2>일시정지</h2>
+        <div id="pauseList" style="display: flex; flex-direction: column; gap: 10px;">
+            <button id="resumeBtn" class="song-btn">계속하기 (ESC)</button>
+            <button id="restartBtn" class="song-btn">처음부터 다시</button>
+            <button id="quitBtn" class="song-btn">노래 선택으로 나가기</button>
+        </div>
+    </div>
+
+    <script src="js/sceneManager.js"></script>
+    <script src="js/gameEngine.js"></script>
+    <script src="js/scenes.js"></script>
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
