@@ -430,14 +430,21 @@ class GameScene extends Scene {
         }
     }
 
-    exit() {
-        if (this.keyHandler) window.removeEventListener('keydown', this.keyHandler);
+exit() {
+        if (this.keyHandler) {
+            window.removeEventListener('keydown', this.keyHandler);
+            this.keyHandler = null;
+        }
         if (this.audio) {
             this.audio.pause();
-            this.audio.currentTime = 0;
+            this.audio.currentTime = 0; 
+            this.audio = null;
         }
         if (this.pauseUI) {
             this.pauseUI.style.display = 'none';
+            this.resumeBtn.removeEventListener('click', this.resumeHandler);
+            this.restartBtn.removeEventListener('click', this.restartHandler);
+            this.quitBtn.removeEventListener('click', this.quitHandler);
         }
     }
 }
